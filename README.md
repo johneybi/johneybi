@@ -26,7 +26,7 @@
 | :--- | :--- |
 | [**SOROK**](https://github.com/johneybi/whisper-batch-tool)<br><sub>Electron · React<br>Rust · WASAPI</sub> | Windows용 로컬 전사 앱입니다. 파일 대기열과 실시간 채널 자동 전사를 구분하고, TXT·SRT 미리보기를 Rust 전사 엔진 및 앱 오디오 캡처와 연결했습니다. |
 | [**InvestKitchen**](https://github.com/johneybi/InvestKitchen#the-product-experience)<br><sub>Python · MCP<br>[Svelte · Tauri](https://github.com/johneybi/InvestKitchen/pull/97)<br>Draft PR #97</sub> | 직접 호스팅하는 투자 의사결정 도구입니다. 시장 자료와 계좌 상태를 함께 보되, AI 제안과 사용자 승인을 분리했습니다. 승인한 변경은 저장 후 다시 읽어 확인합니다. |
-| [**KeyStitch Native**](https://github.com/johneybi/keystitch-native)<br><sub>Rust · Virtual HID</sub> | Windows와 Mac에서 키보드·마우스·클립보드를 공유합니다. 한영 전환 직후 첫 글자가 잘못 입력되는 문제를 재현하고 Mac에서 첫 키 입력을 20ms 늦췄습니다. [두 기기 간 25회 검증](https://github.com/johneybi/keystitch-native/blob/341e5cffb54cec1eba599e10b2d84f2996db72d5/macos-vhid/README.md#actual-windows-to-mac-wire-and-browser-result) |
+| [**KeyStitch Native**](https://github.com/johneybi/keystitch-native/blob/keystitch-native/README.ko.md)<br><sub>Rust · Virtual HID</sub> | Windows와 Mac에서 키보드·마우스·클립보드를 공유합니다. 한영 전환 직후 첫 글자가 잘못 입력되는 문제를 재현하고 Mac에서 첫 키 입력을 20ms 늦췄습니다. [두 기기 간 25회 검증](https://github.com/johneybi/keystitch-native/blob/341e5cffb54cec1eba599e10b2d84f2996db72d5/macos-vhid/README.md#actual-windows-to-mac-wire-and-browser-result) |
 
 <details>
 <summary>English overview</summary>
