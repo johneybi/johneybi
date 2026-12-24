@@ -1,14 +1,20 @@
-# ESK · Design Engineer & Product Builder
+## 인터랙션 실험실
 
-제품의 사용자 흐름과 시각 언어를 설계하고, 토큰·컴포넌트·상태 모델을 실제 동작하는 인터페이스로 구현합니다. AI를 개발 도구로 활용하며 설계 판단을 코드, 테스트, 실행 가능한 데모로 연결합니다.
+온도 조절기의 한 눈금부터 목록이 나타나는 속도까지, 디자인 시스템의 규칙을 직접 시험할 수 있는 도구를 만듭니다.
 
-### Design engineering & product design
+<p>
+  <a href="https://johneybi.github.io/flowthing/"><img src="./assets/flowthing.png" width="49%" alt="Flowthing 데모 열기 · 설정 온도를 24도에서 25도로 올린 원형 다이얼" /></a>
+  <a href="https://johneybi.github.io/quilt-ui-kit/design-system/examples/design-lab/?view=motion&amp;lab=tokens"><img src="./assets/quilt.png" width="49%" alt="Quilt 모션 실험실 열기 · 세 항목의 등장 곡선과 360ms로 설정한 지속 시간" /></a>
+</p>
 
-- **[Flowthing](https://github.com/johneybi/flowthing)** — 기기 명세를 검증해 IoT 제어 UI를 조립하는 디자인 시스템. [Assembly Lab 체험](https://johneybi.github.io/flowthing/?page=lab)
-- **[Quilt](https://github.com/johneybi/quilt-ui-kit)** — 토큰·컴포넌트·모션 변수를 실제 화면에서 비교하는 UI 시스템. [Motion Lab 체험](https://johneybi.github.io/quilt-ui-kit/design-system/examples/design-lab/?view=motion&lab=tokens)
+**[Flowthing](https://github.com/johneybi/flowthing)** · [Assembly Lab](https://johneybi.github.io/flowthing/?page=lab)에서 **0.5 단위 온도**를 고른 뒤 **읽기 전용 센서**로 바꿔 보세요. 기기 명세에 따라 슬라이더가 사라지고 측정값만 남습니다.
 
-### Product building & systems engineering
+**[Quilt](https://github.com/johneybi/quilt-ui-kit)** · [Motion Lab](https://johneybi.github.io/quilt-ui-kit/design-system/examples/design-lab/?view=motion&amp;lab=tokens)에서 **A/B 비교 → 동시 재생**을 눌러 보세요. 목록의 각 항목이 220ms와 360ms에 걸쳐 나타나는 모습을 나란히 비교할 수 있습니다.
 
-- **[SOROK](https://github.com/johneybi/whisper-batch-tool)** — 파일·실시간 전사 UI와 Rust 네이티브 엔진을 연결한 Windows 데스크톱 제품.
-- **[InvestKitchen](https://github.com/johneybi/InvestKitchen)** — 근거·계좌 상태·의사결정·승인을 분리한 로컬 투자 워크스페이스. [제품과 디자인 보기](https://github.com/johneybi/InvestKitchen#the-product-experience)
-- **[KeyStitch Native](https://github.com/johneybi/keystitch-native)** — Windows–Mac 입력 공유, IME와 인증된 클립보드 연결을 구현한 Rust 베타.
+## 제품에 담은 설계 결정
+
+| 프로젝트 | 구현과 검증 |
+| --- | --- |
+| **[SOROK](https://github.com/johneybi/whisper-batch-tool)** | 대기열에서 파일을 고르면 바로 아래에서 전사 원문(TXT)과 자막(SRT)을 번갈아 볼 수 있습니다. |
+| **[InvestKitchen](https://github.com/johneybi/InvestKitchen#the-product-experience)** | AI의 제안과 사용자의 승인을 분리하고, 승인한 변경이 실제로 저장됐는지 다시 확인합니다. |
+| **[KeyStitch Native](https://github.com/johneybi/keystitch-native)** | 한영 전환 직후 첫 글자가 잘못 찍히는 문제를 재현하고 Mac에서 첫 키 입력을 20ms 늦췄습니다. [Windows → Mac 검증 25회](https://github.com/johneybi/keystitch-native/blob/341e5cffb54cec1eba599e10b2d84f2996db72d5/macos-vhid/README.md#actual-windows-to-mac-wire-and-browser-result) |
